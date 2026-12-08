@@ -10,12 +10,12 @@
         }
     ],
     "require" : {
-        "squizlabs/php_codesniffer": "^3.3.1",
+        "squizlabs/php_codesniffer": "^3.13.6",
         "wp-coding-standards/wpcs": "^3.4.1"
     },
-    "scripts" : {
-        "setup-phpcs": "phpcs --config-set installed_paths ../../..,../../../vendor/wp-coding-standards/wpcs",
-        "post-install-cmd": "@setup-phpcs",
-        "post-update-cmd" : "@setup-phpcs"
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
     }
 }
